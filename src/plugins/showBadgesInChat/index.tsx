@@ -42,9 +42,9 @@ function CheckBadge({ badge, author }: { badge: string; author: User; }): JSX.El
         case "EndcordDonor":
             return (
                 <span style={{ order: settings.store.EndcordDonorPosition }}>
-                    {badges.getDonorBadges(author.id)?.map(badge => (
+                    {badges.getDonorBadges(author.id)?.map((badge, index) => (
                         <RoleIconComponent
-                            key={author.id}
+                            key={`${author.id}-${badge.id ?? index}`}
                             className={roleIcon}
                             name={badge.description}
                             size={20}
@@ -71,10 +71,10 @@ function CheckBadge({ badge, author }: { badge: string; author: User; }): JSX.El
         case "DiscordProfile":
             const chatBadges = discordBadges
                 .filter(badge => (author.flags || author.publicFlags) & (1 << badge[0]))
-                .map(badge => (
+                .map((badge, index) => (
 
                     <RoleIconComponent
-                        key={author.id}
+                        key={`${author.id}-${badge[0] ?? index}`}
                         className={roleIcon}
                         name={badge[1]}
                         size={20}
