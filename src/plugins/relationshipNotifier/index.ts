@@ -6,41 +6,44 @@
 
 import { Devs } from "@utils/constants";
 import definePlugin from "@utils/types";
+import { findByPropsLazy } from "@webpack";
 
 import { onChannelDelete, onGuildDelete, onRelationshipRemove, removeFriend, removeGroup, removeGuild } from "./functions";
 import settings from "./settings";
 import { syncAndRunChecks, syncFriends, syncGroups, syncGuilds } from "./utils";
 
+type AnyFn = (...args: unknown[]) => unknown;
+type ActionModule = Record<string, AnyFn | undefined>;
+
+const RelationshipActions: ActionModule = findByPropsLazy("removeRelationship", "addRelationship");
+const GuildActions: ActionModule = findByPropsLazy("leaveGuild");
+const PrivateChannelActions: ActionModule = findByPropsLazy("closePrivateChannel");
+
+const originals: Array<{ mod: ActionModule; key: string; fn: AnyFn; }> = [];
+
+function wrapAction(mod: ActionModule, key: string, onCall: (id: string) => void) {
+    const orig = mod?.[key];
+    if (typeof orig !== "function") return;
+    originals.push({ mod, key, fn: orig });
+    mod[key] = function (this: unknown, id: unknown, ...rest: unknown[]) {
+        if (typeof id === "string") onCall(id);
+        return orig.apply(this, [id, ...rest]);
+    };
+}
+
+function unwrapActions() {
+    while (originals.length) {
+        const { mod, key, fn } = originals.pop()!;
+        mod[key] = fn;
+    }
+}
+
 export default definePlugin({
     name: "RelationshipNotifier",
     description: "Notifies you when a friend, group chat, or server removes you.",
     tags: ["Friends", "Notifications"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     settings,
-
-    patches: [
-        {
-            find: "removeRelationship:(",
-            replacement: {
-                match: /(removeRelationship:\((\i),\i,\i\)=>)/,
-                replace: "$1($self.removeFriend($2),0)||"
-            }
-        },
-        {
-            find: "async leaveGuild(",
-            replacement: {
-                match: /(leaveGuild\((\i)\){)/,
-                replace: "$1$self.removeGuild($2);"
-            }
-        },
-        {
-            find: "},closePrivateChannel(",
-            replacement: {
-                match: /(closePrivateChannel\((\i)\){)/,
-                replace: "$1$self.removeGroup($2);"
-            }
-        }
-    ],
 
     flux: {
         GUILD_CREATE: syncGuilds,
@@ -57,9 +60,16 @@ export default definePlugin({
     },
 
     async start() {
+        wrapAction(RelationshipActions, "removeRelationship", removeFriend);
+        wrapAction(GuildActions, "leaveGuild", removeGuild);
+        wrapAction(PrivateChannelActions, "closePrivateChannel", removeGroup);
         setTimeout(() => {
             syncAndRunChecks();
         }, 5000);
+    },
+
+    stop() {
+        unwrapActions();
     },
 
     removeFriend,
