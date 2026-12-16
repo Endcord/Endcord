@@ -1,0 +1,20 @@
+/* What Reduced Motion leaves running. 1ms rather than none, so code waiting for animationend or transitionend still gets it */
+[data-ec-perf-still] *,
+[data-ec-perf-still] *::before,
+[data-ec-perf-still] *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+}
+
+[data-ec-perf-flat] *,
+[data-ec-perf-flat] *::before,
+[data-ec-perf-flat] *::after {
+    backdrop-filter: none !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    will-change: auto !important;
+}
