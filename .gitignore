@@ -31,3 +31,6 @@ ExtensionCache/
 
 # Benchmark screenshots show the account that ran it; they stay local
 benchmark/*/screens/
+
+# Private keys
+*.pem
