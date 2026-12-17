@@ -13,12 +13,12 @@ import { Devs, DevsById } from "@utils/constants";
 import { copyWithToast } from "@utils/discord";
 import { t } from "@utils/i18n";
 import { Logger } from "@utils/Logger";
-import { EndcordDeveloperIds, isEndcordDeveloper, isPluginDev } from "@utils/misc";
+import { isPluginDev } from "@utils/misc";
 import definePlugin from "@utils/types";
 import { ContextMenuApi, Menu, UserStore } from "@webpack/common";
 import type { ReactElement } from "react";
 
-import { CONTRIBUTOR_ICON, DEVELOPER_ICON } from "./badgeArt";
+import { CONTRIBUTOR_ICON } from "./badgeArt";
 import { openBadgeDetails } from "./BadgeDetails";
 import { renderBadgeHoverCard } from "./BadgeHoverCard";
 import { describeDiscordBadge, getProfileBadges, learnBadges, loadLearnedBadges, rememberProfileBadges, requestCatalog } from "./discordBadges";
@@ -85,10 +85,7 @@ function endcordBadge(id: string, icon: string, title: string, flavor: string, t
     };
 }
 
-// Endcord developer and contributor badges. Only a handful of people have either, so both rank above Discord's
-// rarest
-const DeveloperBadge = endcordBadge("endcord_developer", DEVELOPER_ICON, "Endcord Developer", "Makes Endcord",
-    () => t("Given to the people who make Endcord. {count} people have it.", { count: EndcordDeveloperIds.length }), isEndcordDeveloper);
+// Endcord contributor badge. Only a handful of people have it, so it ranks above Discord's rarest
 const ContributorBadge = endcordBadge("endcord_contributor", CONTRIBUTOR_ICON, "Endcord Contributor", "Helped build Endcord",
     () => t("Given to the people who helped build Endcord. {count} people have it.", { count: Object.keys(DevsById).length }), isPluginDev);
 
@@ -188,7 +185,6 @@ export default definePlugin({
     ],
 
     start() {
-        addProfileBadge(DeveloperBadge);
         addProfileBadge(ContributorBadge);
         addProfileBadge(SupporterBadge);
         startSupporterBadges();
@@ -196,7 +192,6 @@ export default definePlugin({
     },
 
     stop() {
-        removeProfileBadge(DeveloperBadge);
         removeProfileBadge(ContributorBadge);
         removeProfileBadge(SupporterBadge);
         stopSupporterBadges();
@@ -260,8 +255,8 @@ export default definePlugin({
             return copy;
         });
 
-        // Endcord's badges always lead, the developer one first
-        const ours = [DeveloperBadge.id, ContributorBadge.id].map(id => badges.find(badge => badge?.id === id)).filter(Boolean);
+        // Endcord's badge always leads
+        const ours = [ContributorBadge.id].map(id => badges.find(badge => badge?.id === id)).filter(Boolean);
         if (ours.length) badges = [...ours, ...badges.filter(badge => !ours.includes(badge))];
 
         rememberProfileBadges(profile.userId, badges);
