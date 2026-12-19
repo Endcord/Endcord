@@ -128,43 +128,26 @@ export default definePlugin({
                     match: /alt:" ","aria-hidden":!0,src:.{0,50}(\i).iconSrc/,
                     replace: "...$1.props,$&"
                 },
-                // Every badge Discord would give a plain tooltip gets Discord's own rich hover card instead,
-                // the one Nitro badges have: the big picture, the name and a line under it
+                // With Discord's badge pages always on, Endcord's own badges use our hover card instead of
+                // Discord's catalog lookup (which wouldn't find them)
                 {
-                    match: /return(\(0,\i\.jsx\)\(\i\.\i,\{__unsupportedReactNodeAsText:(\i),forceOpen:(\i),delay:(?:\i\.\i|\d+),ariaHidden:!0,children:(\i)\},(`\$\{(\i)\.id\}-\$\{\i\}`)\))/,
-                    replace: "return $self.renderBadgeHoverCard($6,$4,$2,$3,$5)??$1"
-                },
-                // With Discord's badge pages on, it would look ours up in its own catalog and find nothing,
-                // so ours take the path above and keep their own name, rarity and details
-                {
-                    match: /if\((\i)\)(return\(0,\i\.jsx\)\(\i,\{shouldShow:!?\i,legacyBadgeId:(\i)\.id)/,
-                    replace: "if($1&&!$3.isEndcordBadge)$2"
-                },
-                // Nitro's levels get the small card Discord's badge pages use, with the level's art, name and
-                // rarity, instead of the big promotional one
-                {
-                    match: /(badgeId:\i\.id,targetElementRef:\i,)mode:"tooltip"/,
-                    replace: '$1mode:"mini-tooltip"'
+                    match: /return(\(0,\i\.jsx\)\(\i,\{shouldShow:!?\i,legacyBadgeId:(\i)\.id,userId:\i\?\.userId,fallbackTitle:\i\.description,fallbackIconSrc:.{0,80}?children:(\(0,\i\.jsx\)\(\i\.\i,\{\.\.\.\i,children:\i\}\))\},(`\$\{\i\.id\}-\$\{\i\}`)\))/,
+                    replace: "return $2.isEndcordBadge?$self.renderBadgeHoverCard($2,$3,$2.description,!1,$4)??$1:$1"
                 },
                 // Clicking one of Discord's badges opens its page, as it does with Discord's badge pages on
                 {
-                    match: /(\i)\.preventDefault\(\),\(0,\i\.openBadgeDirectoryModal\)\(\{initialBadgeId:\(0,\i\.\i\)\((\i)\.id\),targetUserId:(\i)\?\.userId.{0,80}?\}\);return\}/,
-                    replace: "$&if($self.openDiscordBadgePage($2,$3?.userId,$1))return;"
+                    match: /(\i)\.preventDefault\(\);let (\i)=\(0,\i\.\i\)\((\i)\.id\);.{0,80}?\(0,\i\.openBadgeDirectoryModal\)\(\{initialBadgeId:\2,targetUserId:(\i)\?\.userId.{0,80}?\}\);return\}/,
+                    replace: "if($self.openDiscordBadgePage($3,$4?.userId,$1))return;$&"
                 },
-                // With Discord's badge pages on, a profile shows six badges and "+N" opens Discord's page, which only
-                // lists the badges Discord's servers know: the rest, Endcord's among them, were nowhere to be seen
+                // A profile shows six badges and "+N" opens Discord's page, which only lists the badges Discord's
+                // servers know: the rest, Endcord's among them, were nowhere to be seen
                 {
-                    match: /(\i)>0&&\(\i\?.{0,160}?onClick:function\(\)\{(?=let \i=null!=(\i))/,
+                    match: /(\i)>0&&\(.{0,260}?onClick:function\(\)\{\i\(\);(?=let \i=null!=(\i))/,
                     replace: "$&if($self.openAllBadges($2,$1))return;"
                 },
-                // Path with 2026-04-badge-discovery OFF
+                // Render custom React badge components (e.g. from plugins)
                 {
-                    match: /(?<=forceOpen:.{0,40}?ariaHidden:!0,)children:(?=.{0,50}?(\i)\.id)/,
-                    replace: "children:$1.component?$self.renderBadgeComponent({...$1}):"
-                },
-                // Path with 2026-04-badge-discovery ON
-                {
-                    match: /(?<=fallbackIconSrc:.{0,50}?)children:(?=.{0,50}?(\i)\.id)/,
+                    match: /(?<=fallbackIconSrc:.{0,80}?)children:(?=.{0,60}?(\i)\.id)/,
                     replace: "children:$1.component?$self.renderBadgeComponent({...$1}):"
                 },
                 // handle onClick and onContextMenu
