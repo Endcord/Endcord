@@ -77,7 +77,7 @@ export default definePlugin({
     name: "ReviewDB",
     description: "Review other users (Adds a new settings to profiles)",
     tags: ["Friends", "Servers"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
 
     settings,
     contextMenus: {

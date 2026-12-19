@@ -14,7 +14,7 @@ migrateRemovedPlugin("ReverseText", "TalkInReverse");
 export default definePlugin({
     name: "ReverseText",
     description: "/reverse flips your message backwards.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     dependencies: ["CommandsAPI"],
     commands: [
         {

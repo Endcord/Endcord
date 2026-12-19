@@ -28,7 +28,7 @@ export default definePlugin({
     name: "Decor",
     description: "Create and use your own custom avatar decorations, or pick your favorite from the presets.",
     tags: ["Appearance", "Customisation"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     patches: [
         // Patch MediaResolver to return correct URL for Decor avatar decorations
         {

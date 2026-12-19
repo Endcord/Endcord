@@ -11,7 +11,7 @@ export default definePlugin({
     name: "1FA",
     description: "Hides the warning that asks moderators to enable two-factor authentication",
     tags: ["Privacy", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     patches: [
         {
             find: "APPLICATION_SUBSCRIPTION_EXPIRATION:",

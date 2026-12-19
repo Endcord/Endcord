@@ -11,7 +11,7 @@ export default definePlugin({
     name: "NoSystemBadge",
     description: "Disables the taskbar and system tray unread count badge.",
     tags: ["Notifications", "Appearance"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     patches: [
         {
             find: ",setSystemTrayApplications",

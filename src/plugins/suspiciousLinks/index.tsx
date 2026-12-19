@@ -57,7 +57,7 @@ export default definePlugin({
     name: "SuspiciousLinks",
     description: "Warns you under a message when a link in it only pretends to be a site like Discord or Steam: look-alike names, letters from other alphabets and links that hide where they go. Nothing is looked up online.",
     tags: ["Privacy", "Chat"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
 
     renderMessageAccessory: props => <Warnings message={props.message} />,
 

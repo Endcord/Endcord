@@ -541,7 +541,7 @@ const channelContextMenuPatch: NavContextMenuPatchCallback = (children, { channe
 
 export default definePlugin({
     name: "ChannelWallpaper",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     tags: ["Appearance", "Utility"],
     description: "Allows for custom backgrounds for every individual channel. In a DM with sync on, a wallpaper picked from a file is uploaded to Imgur so your friend can see it; anyone with that link can open it.",
     settings,

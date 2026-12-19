@@ -38,7 +38,7 @@ migrateRemovedPlugin("MusicControls", "SpotifyControls", { settings: { showSpoti
 export default definePlugin({
     name: "MusicControls",
     description: "Music Controls and Lyrics for multiple services ",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     settings,
     tags: ["Media", "Activity"],
     searchTerms: [

@@ -58,7 +58,7 @@ export default definePlugin({
     name: "CallTimer",
     description: "Shows how long you have been in the current voice call",
     tags: ["Voice", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     managedStyle: alignedChatInputFix,
     settings,
 

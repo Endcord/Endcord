@@ -22,7 +22,7 @@ const settings = definePluginSettings({
 export default definePlugin({
     name: "FixSpotifyEmbeds",
     description: "Fixes spotify embeds being incredibly loud by letting you customise the volume",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     tags: ["Media", "Customisation"],
     settings,
 });

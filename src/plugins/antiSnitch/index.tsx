@@ -52,7 +52,7 @@ export default definePlugin({
     name: "AntiSnitch",
     description: "Alerts you with a sound and toast whenever selected users start typing in your current channel.",
     tags: ["Privacy", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     settings,
     start() {
         FluxDispatcher.subscribe("VOICE_STATE_UPDATES", cb);

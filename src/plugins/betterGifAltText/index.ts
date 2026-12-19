@@ -9,7 +9,7 @@ import definePlugin from "@utils/types";
 
 export default definePlugin({
     name: "BetterGifAltText",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     description:
         "Change GIF alt text from simply being 'GIF' to containing the gif tags / filename",
     tags: ["Media", "Accessibility", "Customisation"],

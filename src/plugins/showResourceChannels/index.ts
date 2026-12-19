@@ -11,7 +11,7 @@ export default definePlugin({
     name: "ShowResourceChannels",
     description: "Shows the channels hidden behind Server Resources in the channel list.",
     tags: ["Servers"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     patches: [
         {
             find: ".GUILD_DIRECTORY:null",

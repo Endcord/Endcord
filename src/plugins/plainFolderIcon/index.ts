@@ -13,7 +13,7 @@ export default definePlugin({
     name: "PlainFolderIcon",
     description: "Shows server folders as a plain folder icon, without the small server icons inside.",
     tags: ["Appearance", "Customisation"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
 
     patches: [
         {

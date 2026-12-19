@@ -44,7 +44,7 @@ export default definePlugin({
     name: "BannersEverywhere",
     description: "Displays banners in the member list",
     tags: ["Appearance", "Customisation"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     settings,
     patches: [
         {

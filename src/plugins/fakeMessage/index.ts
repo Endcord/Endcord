@@ -133,7 +133,7 @@ export default definePlugin({
     name: "FakeMessage",
     description: "Show a fake message as any user with /fakemsg, or a Nitro gift with /fakegift. Only you can see them.",
     tags: ["Chat", "Fun"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     dependencies: ["CommandsAPI"],
 
     commands: [

@@ -151,7 +151,7 @@ const settings = definePluginSettings({
 
 export default definePlugin({
     name: "ContentWarning",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     description: "Allows you to specify certain trigger words that will be blurred by default. Hovering/Clicking on the blurred content will reveal it.",
     tags: ["Appearance", "Utility"],
     settings,

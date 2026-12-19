@@ -12,7 +12,7 @@ export default definePlugin({
     name: "NoProfileThemes",
     description: "Completely removes Nitro profile themes from everyone but yourself",
     tags: ["Appearance"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     patches: [
         {
             find: "hasThemeColors(){",

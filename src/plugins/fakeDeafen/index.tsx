@@ -140,7 +140,7 @@ export default definePlugin({
     name: "FakeDeafen",
     description: "Makes others see you as deafened while you can still hear everything. Sends a real voice state update so the icon shows for everyone.",
     tags: ["Voice", "Fun"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     dependencies: ["ChatInputButtonAPI", "UserAreaAPI"],
 
     userAreaButton: {

@@ -165,7 +165,7 @@ export default definePlugin({
     name: "InvisibleChat",
     description: "Hides encrypted text inside messages that look ordinary.",
     tags: ["Chat"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     dependencies: ["MessageUpdaterAPI", "ChatInputButtonAPI", "MessagePopoverAPI"],
     reporterTestable: ReporterTestable.Patches,
     settings,

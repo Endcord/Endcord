@@ -16,7 +16,7 @@ export default definePlugin({
     name: "FriendCodes",
     description: "Generate FriendCodes to easily add friends",
     tags: ["Friends", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     patches: [
         {
             find: "#{intl::ADD_FRIEND})}),(",

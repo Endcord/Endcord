@@ -142,7 +142,7 @@ export default definePlugin({
     name: "LocalTimes",
     description: "When a message has a time with a time zone in it, like \"8pm EST\" or \"14:00 UTC\", shows that time in your own time zone under it.",
     tags: ["Chat", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
 
     renderMessageAccessory: props => <LocalTimesLine message={props.message} />
 });

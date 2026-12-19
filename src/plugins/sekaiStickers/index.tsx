@@ -47,7 +47,7 @@ export default definePlugin({
     description: "Sekai Stickers built in discord originally from github.com/TheOriginalAyaka",
     dependencies: ["ChatInputButtonAPI"],
     tags: ["Chat", "Emotes"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     settings,
     chatBarButton: {
         icon: kanadeSvg,

@@ -82,7 +82,7 @@ export default definePlugin({
     name: "CustomCommands",
     description: "Allows you to create custom slash commands / tags",
     searchTerms: ["MessageTags"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     tags: ["Commands", "Customisation", "Utility"],
     settings,
 

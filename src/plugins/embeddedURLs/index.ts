@@ -20,7 +20,7 @@ export default definePlugin({
     description: `Turns plain social links into embeddable URLs so posts
     and videos are fully viewable in Discord instead of forcing users to open the external site.`,
     tags: ["Chat", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
 
     replaceUrl(originalUrl: string): string {
         try {

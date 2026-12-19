@@ -208,7 +208,7 @@ export default definePlugin({
     name: "FakeTag",
     description: "Adds a fake clan tag and badge emoji next to your username. Client-side only.",
     tags: ["Customisation", "Fun"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     settings,
 
     async start() {

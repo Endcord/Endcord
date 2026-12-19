@@ -35,7 +35,7 @@ export default definePlugin({
     name: "StartupTimings",
     description: "Adds Startup Timings to the Settings menu",
     tags: ["Developers"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     start() {
         SettingsPlugin.customEntries.push({
             key: "endcord_startup_timings",

@@ -41,7 +41,7 @@ export default definePlugin({
     name: "StereoScreenshareAudio",
     description: "Patches Discord's WebRTC SDP to enable stereo audio while watching streams (should only be necessary in a browser or Endcord Desktop)",
     tags: ["Voice", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
 
     async start() {
         const SRD = RTCPeerConnection.prototype.setRemoteDescription as any;

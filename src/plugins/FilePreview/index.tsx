@@ -40,7 +40,7 @@ export default definePlugin({
     name: "FileViewer",
     description: "View PDF, Office and 3D model files inside Discord. The file's link is sent to Google, Microsoft or viewstl.com, which download the file to show it.",
     tags: ["Media", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     settings,
 
     start() {

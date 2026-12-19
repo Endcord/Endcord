@@ -144,7 +144,7 @@ export default definePlugin({
     name: "SendTimestamps",
     description: "Sends timestamps that show in everyone's own time zone, from a button in the chat box or by typing a shortcut.",
     tags: ["Chat", "Commands"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     settings,
 
     chatBarButton: {

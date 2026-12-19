@@ -55,7 +55,7 @@ export default definePlugin({
     name: "ReadAllNotificationsButton",
     description: "Marks every server as read with a single button.",
     tags: ["Notifications", "Shortcuts"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     dependencies: ["ServerListAPI"],
 
     renderReadAllButton: ErrorBoundary.wrap(ReadAllButton, { noop: true }),

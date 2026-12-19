@@ -92,7 +92,7 @@ export default definePlugin({
     name: "SecretGuard",
     description: "Stops a message that looks like it has a token, key, password or card number in it. Press Enter again to send it anyway.",
     tags: ["Privacy", "Chat"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     settings,
     onBeforeMessageSend: onSend,
 

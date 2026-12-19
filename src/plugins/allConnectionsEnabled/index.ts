@@ -13,7 +13,7 @@ export default definePlugin({
     name: "AllConnectionsEnabled",
     description: "Enables all connections",
     tags: ["Utility", "Customisation"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     patches: [
         {
             find: "getPlatformUserUrl:",

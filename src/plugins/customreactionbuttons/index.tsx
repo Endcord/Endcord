@@ -170,7 +170,7 @@ export default definePlugin({
     name: "CustomReactionButtons",
     description: "Add custom reaction buttons to the message popover, either use the windows emoji picker or you have to copy the custom server emojis markdown.",
     tags: ["Chat", "Utility", "Reactions"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     settings,
 
     async start() {

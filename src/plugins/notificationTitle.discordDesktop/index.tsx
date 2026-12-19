@@ -21,7 +21,7 @@ export default definePlugin({
     name: "NotificationTitle",
     description: "Makes desktop notifications more informative",
     tags: ["Appearance", "Notifications"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
 
     patches: [
         {

@@ -496,7 +496,7 @@ migrateRemovedPlugin("GifMaker", "GifCaptioner");
 export default definePlugin({
     name: "GifMaker",
     description: "Create and caption GIFs from any media in chat or the GIF picker.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     tags: ["Emotes", "Media"],
     settings,
     managedStyle: css,

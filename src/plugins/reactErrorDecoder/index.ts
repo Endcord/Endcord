@@ -14,7 +14,7 @@ export default definePlugin({
     name: "ReactErrorDecoder",
     description: 'Replaces "Minified React Error" with the actual error.',
     tags: ["Developers"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     patches: [
         {
             find: "React has blocked a javascript: URL as a security precaution.",

@@ -16,7 +16,7 @@ export default definePlugin({
     name: "TextScreenshot",
     description: "Send text as a screenshot of a Discord message with your profile",
     tags: ["Commands", "Fun"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     dependencies: ["CommandsAPI"],
 
     commands: [

@@ -12,7 +12,7 @@ export default definePlugin({
     required: true,
     hidden: true,
     description: "Stops Discord from asking for administrator permission to install Discord System Helper.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     patches: [{
         find: "System service installed",
         replacement: {

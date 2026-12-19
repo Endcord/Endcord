@@ -39,7 +39,7 @@ export default definePlugin({
     name: "InRole",
     description: "Shows who has a role, from the role's right-click menu or the /inrole command.",
     tags: ["Commands", "Roles"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     dependencies: ["UserSettingsAPI", "CommandsAPI"],
     start() {
         // DeveloperMode needs to be enabled for the context menu to be shown

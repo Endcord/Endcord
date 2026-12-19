@@ -36,7 +36,7 @@ export default definePlugin({
     name: "Experiments",
     description: "Enables Discord's Experiments and other developer-only features.",
     tags: ["Developers", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
 
     settings,
 

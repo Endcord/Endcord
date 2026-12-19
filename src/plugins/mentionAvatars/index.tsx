@@ -47,7 +47,7 @@ export default definePlugin({
     name: "MentionAvatars",
     description: "Shows user avatars and role icons inside mentions",
     tags: ["Appearance", "Customisation"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
 
     patches: [{
         find: ".USER_MENTION)",

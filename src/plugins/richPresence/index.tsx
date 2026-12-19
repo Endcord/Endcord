@@ -76,7 +76,7 @@ export default definePlugin({
     name: "RichPresence",
     description: "Unified rich presence hub for AudioBookShelf, osu!, stats.fm, Jellyfin, Navidrome, and Gensokyo Radio.",
     tags: ["Activity"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     reporterTestable: ReporterTestable.None,
 
     settings,

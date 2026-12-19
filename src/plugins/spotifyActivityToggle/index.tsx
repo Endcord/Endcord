@@ -90,7 +90,7 @@ export default definePlugin({
     description: "Adds a toggle button for Spotify activity visibility.",
     dependencies: ["UserAreaAPI"],
     tags: ["Activity", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     settings,
 
     userAreaButton: {

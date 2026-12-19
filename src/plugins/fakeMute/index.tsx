@@ -138,7 +138,7 @@ const FakeMuteButton: ChatBarButtonFactory = () => {
 export default definePlugin({
     name: "FakeMute",
     description: "Appear muted to others in voice channels while keeping your microphone active. Toggle from user panel or chat bar.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     tags: ["Voice", "Utility"],
     dependencies: ["ChatInputButtonAPI", "UserAreaAPI"],
 

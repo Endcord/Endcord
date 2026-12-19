@@ -294,7 +294,7 @@ function restoreChannelStore() {
 export default definePlugin({
     name: "SurfaceTranslate",
     description: "Translate channel names, channel topics, and search result text. The text is sent to Google Translate.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     tags: ["Chat", "Utility"],
     settings,
 

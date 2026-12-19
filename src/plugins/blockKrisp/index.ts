@@ -11,7 +11,7 @@ export default definePlugin({
     name: "BlockKrisp",
     description: "Prevent Krisp from loading",
     tags: ["Privacy", "Utility", "Voice"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     patches: [
         // Block loading modules on Desktop
         {

@@ -11,7 +11,7 @@ import definePlugin from "@utils/types";
 export default definePlugin({
     name: "SpaceOut",
     description: "/spaceout p u t s   s p a c e s   between every letter.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     dependencies: ["CommandsAPI"],
     commands: [
         {

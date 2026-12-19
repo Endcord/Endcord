@@ -203,7 +203,7 @@ const SafeVoiceServerButton = ErrorBoundary.wrap(VoiceServerButton, { noop: true
 export default definePlugin({
     name: "VoiceServerInfo",
     description: "Shows the Discord voice relay IP address, location, organization and ping.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     tags: ["Voice", "Utility"],
     dependencies: ["HeaderBarAPI"],
     settings,

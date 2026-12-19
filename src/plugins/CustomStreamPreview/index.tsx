@@ -165,7 +165,7 @@ export default definePlugin({
     name: "CustomStreamPreview",
     description: "Set a custom image as your Discord stream preview.",
     tags: ["Voice", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     dependencies: ["UserAreaAPI"],
 
     userAreaButton: {

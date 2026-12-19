@@ -299,7 +299,7 @@ export default definePlugin({
     description: "Customize Discord's sounds.",
     dependencies: ["AudioPlayerAPI"],
     tags: ["Customisation", "Notifications", "Voice"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     settings,
     startAt: StartAt.Init,
     audioProcessor: getCustomSoundURL,

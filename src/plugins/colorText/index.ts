@@ -36,7 +36,7 @@ export default definePlugin({
     name: "ColorText",
     description: "/color writes your message in color, using the colored code blocks Discord can show.",
     tags: ["Chat", "Commands", "Fun"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     commands: [
         {
             name: "color",

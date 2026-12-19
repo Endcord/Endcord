@@ -15,7 +15,7 @@ export default definePlugin({
     name: "SortReactions",
     description: "Sorts reactions by count in chat.",
     tags: ["Reactions", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     patches: [
         {
             find: "visibleReactionsCount:",

@@ -87,7 +87,7 @@ export default definePlugin({
     name: "QuoteMessage",
     description: "Right-click a message to quote it in your message box, with who wrote it and a link back, or to copy it as a quote.",
     tags: ["Chat", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     settings,
 
     contextMenus: {

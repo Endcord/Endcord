@@ -100,7 +100,7 @@ export default definePlugin({
     name: "DraftList",
     description: "Lists every chat where you left a message unsent, so you can go back and finish it. Open it from the Endcord Toolbox in the title bar.",
     tags: ["Chat", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
 
     toolboxActions: () => (
         <Menu.MenuItem id="ec-draft-list-open" label={t("Unsent messages")} action={openDrafts} />

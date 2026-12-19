@@ -97,7 +97,7 @@ function ReactionName(props: ReactionUserRowProps) {
 export default definePlugin({
     name: "ReactionTimestamps",
     description: "Shows each reaction time in the reaction popout.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     tags: ["Reactions", "Chat"],
 
     patches: [

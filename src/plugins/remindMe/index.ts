@@ -58,7 +58,7 @@ function schedule(r: Reminder) {
 export default definePlugin({
     name: "RemindMe",
     description: "/remindme <amount> <m|h|d> <text> pings you with a desktop notification later. Survives restarts.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     dependencies: ["CommandsAPI"],
 
     async start() {

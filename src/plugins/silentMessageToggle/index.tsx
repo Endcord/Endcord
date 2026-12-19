@@ -90,7 +90,7 @@ const SilentMessageToggle: ChatBarButtonFactory = ({ isMainChat }) => {
 
 export default definePlugin({
     name: "SilentMessageToggle",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     description: "Adds a button to the chat bar to toggle sending a silent message.",
     tags: ["Chat", "Utility"],
     settings,

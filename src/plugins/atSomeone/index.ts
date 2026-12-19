@@ -11,7 +11,7 @@ import { ChannelStore, GuildMemberStore, SelectedChannelStore, SelectedGuildStor
 
 export default definePlugin({
     name: "AtSomeone",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     description: "Mention a random member of the channel",
     tags: ["Chat", "Fun"],
     patches: [

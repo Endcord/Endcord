@@ -119,7 +119,7 @@ export default definePlugin({
     name: "EndcordToolbox",
     description: "Adds the Endcord Control Center to the title bar",
     tags: ["Utility", "Developers"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     enabledByDefault: true,
 
     settings,

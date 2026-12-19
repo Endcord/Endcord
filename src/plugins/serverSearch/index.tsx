@@ -27,7 +27,7 @@ function SearchIcon() {
 
 export default definePlugin({
     name: "ServerSearch",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     description: "Navigate your servers better with a quick search button",
     tags: ["Shortcuts", "Servers"],
 

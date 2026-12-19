@@ -33,7 +33,7 @@ export default definePlugin({
     name: "PartyMode",
     description: "Turns on Discord's party mode: confetti and a little shake as you type.",
     tags: ["Fun"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     reporterTestable: ReporterTestable.None,
     settings,
 

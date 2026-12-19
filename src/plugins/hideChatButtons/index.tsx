@@ -84,7 +84,7 @@ export default definePlugin({
     name: "HideChatButtons",
     description: "Able to hide the chat buttons",
     tags: ["Chat", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     dependencies: ["ChatInputButtonAPI"],
     settings,
     startAt: StartAt.Init,

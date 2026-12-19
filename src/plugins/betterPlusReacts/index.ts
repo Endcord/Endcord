@@ -11,7 +11,7 @@ import { MessageStore } from "@webpack/common";
 
 export default definePlugin({
     name: "BetterPlusReacts",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     description: "React to an earlier message by typing +:emoji:, with one + per message back",
     tags: ["Chat", "Emotes"],
     patches: [

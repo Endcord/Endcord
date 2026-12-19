@@ -36,7 +36,7 @@ export default definePlugin({
     name: "ThemeLibrary",
     description: "A library of themes for Endcord.",
     tags: ["Appearance", "Customisation"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     enabledByDefault: true,
     settings,
     toolboxActions: {

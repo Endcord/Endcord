@@ -11,7 +11,7 @@ export default definePlugin({
     name: "NoRoleHeaders",
     description: "Removes the role headers from the member list, so everyone is listed together.",
     tags: ["Appearance", "Fun", "Roles"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     patches: [
         {
             find: "this.updateMaxContentFeedRowSeen()",

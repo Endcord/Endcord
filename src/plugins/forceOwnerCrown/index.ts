@@ -12,7 +12,7 @@ import { GuildStore } from "@webpack/common";
 export default definePlugin({
     name: "ForceOwnerCrown",
     description: "Force the owner crown next to usernames even if the server is large.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     tags: ["Roles", "Appearance", "Servers"],
     patches: [
         {

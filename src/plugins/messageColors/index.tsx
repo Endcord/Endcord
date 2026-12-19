@@ -25,7 +25,7 @@ const requiredFirstCharacters = ["r", "h", "#"].flatMap(v => [v, v.toUpperCase()
 
 export default definePlugin({
     name: "MessageColors",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     description: "Displays color codes like #FF0042 inside of messages",
     tags: ["Appearance", "Chat"],
     settings,

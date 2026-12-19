@@ -86,7 +86,7 @@ export default definePlugin({
     name: "SteamStatusSync",
     description: "Syncs your Discord status to Steam: Online, Away, Invisible or Offline.",
     tags: ["Activity", "Appearance", "Customisation"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
 
     settings,
 

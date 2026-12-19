@@ -146,7 +146,7 @@ export default definePlugin({
     name: "ShowConnections",
     description: "Show connected accounts in user popouts",
     tags: ["Friends", "Appearance"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     settings,
 
     patches: [

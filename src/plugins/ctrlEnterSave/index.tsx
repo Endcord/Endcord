@@ -113,7 +113,7 @@ export default definePlugin({
     settings,
     description: "Adds a keybind to save settings. YOU HAVE TO SET THE KEYBIND IN SETTINGS.",
     tags: ["Chat", "Shortcuts"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     patches: [
         {
             // Unsaved-changes notice; the plain prop name also appears in guild settings

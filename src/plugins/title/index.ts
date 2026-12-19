@@ -30,7 +30,7 @@ export default definePlugin({
     name: "Title",
     description: "Replaces the window title prefix",
     tags: ["Customisation"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     settings,
 
     patches: [

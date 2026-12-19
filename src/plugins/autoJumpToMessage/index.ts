@@ -21,7 +21,7 @@ export default definePlugin({
     name: "AutoJumpToMessage",
     description: "Automatically opens the channel from new messages.",
     tags: ["Chat", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     settings,
     flux: {
         RPC_NOTIFICATION_CREATE({ channelId }) {

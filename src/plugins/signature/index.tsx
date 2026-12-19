@@ -103,7 +103,7 @@ export default definePlugin({
     description: "Automated fingerprint/end text",
     dependencies: ["CommandsAPI", "ChatInputButtonAPI", "MessagePopoverAPI"],
     tags: ["Appearance", "Chat"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     onBeforeMessageSend(channelId, msg) {
         if (settings.store.isEnabled) msg.content = textProcessing(msg.content);
     },

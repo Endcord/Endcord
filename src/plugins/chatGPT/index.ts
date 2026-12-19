@@ -163,7 +163,7 @@ export default definePlugin({
     description:
         "Allows using ChatGPT directly in Discord with configurable settings",
     tags: ["Chat", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
     dependencies: ["CommandsAPI"],
     settings,
     commands: [

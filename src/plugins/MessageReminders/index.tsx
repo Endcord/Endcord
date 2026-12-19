@@ -126,7 +126,7 @@ function RemindersModal({ rootProps }: { rootProps: RenderModalProps; }) {
 export default definePlugin({
     name: "MessageReminders",
     description: "Right-click a message to be reminded about it later. A notification brings you right back to it.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     tags: ["Utility", "Chat"],
 
     contextMenus: {

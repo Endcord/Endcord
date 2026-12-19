@@ -584,7 +584,7 @@ export default definePlugin({
     name: "RecentChannelSwitcher",
     description: "Use Ctrl+Tab to preview and switch between recently opened channels and DMs.",
     tags: ["Shortcuts", "Chat", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     settings,
 
     async start() {

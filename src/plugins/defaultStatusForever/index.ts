@@ -11,7 +11,7 @@ export default definePlugin({
     name: "DefaultStatusForever",
     description: "Make statuses default to last forever",
     tags: ["Activity", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.ewlle],
 
     patches: [
         {

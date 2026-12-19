@@ -69,7 +69,7 @@ export default definePlugin({
     name: "LoginWithQR",
     description: "Lets you sign in on another device by scanning its login QR code, just like on mobile.",
     tags: ["Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
 
     settings,
 

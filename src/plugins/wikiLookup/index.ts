@@ -11,7 +11,7 @@ import definePlugin from "@utils/types";
 export default definePlugin({
     name: "WikiLookup",
     description: "/wiki pulls a short Wikipedia summary for anything (sent only to you).",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     dependencies: ["CommandsAPI"],
     commands: [
         {

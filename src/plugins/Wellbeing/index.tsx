@@ -59,7 +59,7 @@ const logger = new Logger("Wellbeing");
 export default definePlugin({
     name: "Wellbeing",
     description: "A gentle, private dashboard of how you use Discord — screen time, messages and calm controls. Everything stays on your computer.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     settings,
 
     flux: {

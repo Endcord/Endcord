@@ -15,7 +15,7 @@ export default definePlugin({
     name: "NewPluginsManager",
     description: "Utility that notifies you when new plugins are added to Endcord",
     tags: ["Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     enabledByDefault: true,
     flux: {
         async POST_CONNECTION_OPEN() {

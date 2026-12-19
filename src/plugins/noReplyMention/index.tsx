@@ -51,7 +51,7 @@ export default definePlugin({
     name: "NoReplyMention",
     description: "Disables reply pings by default",
     tags: ["Chat", "Notifications"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     settings,
 
     shouldMention(message: Message, isHoldingShift: boolean) {

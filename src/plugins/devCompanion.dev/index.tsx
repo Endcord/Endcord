@@ -235,7 +235,7 @@ export default definePlugin({
     name: "DevCompanion",
     description: "Dev Companion Plugin",
     tags: ["Developers", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     reporterTestable: ReporterTestable.None,
     settings,
 

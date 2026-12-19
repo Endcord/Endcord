@@ -46,7 +46,7 @@ function refresh(channelId: string) {
 export default definePlugin({
     name: "ShowTypingUsers",
     description: "Shows a badge in the channel header listing who is currently typing.",
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi, Devs.kraethis],
     tags: ["Chat", "Utility"],
 
     start() {

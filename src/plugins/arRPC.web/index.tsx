@@ -30,7 +30,7 @@ export default definePlugin({
     name: "WebRichPresence (arRPC)",
     description: "Shows the games and apps arRPC sees as your status, in the browser and in Endcord Desktop. Needs arRPC running on this computer (experimental)",
     tags: ["Activity", "Utility"],
-    authors: [Devs.rootpoi, Devs.kraethis, Devs.ewlle],
+    authors: [Devs.rootpoi],
     reporterTestable: ReporterTestable.None,
 
     settingsAboutComponent: () => (
