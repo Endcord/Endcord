@@ -130,12 +130,12 @@ const DS_ENABLED = "customProfile_enabled";
 
 const DS_PRESETS = "customProfile_presets";
 
-const LS_KEY_DATA = "EndcordCP_data";
-const LS_KEY_ENABLED = "EndcordCP_enabled";
+const LS_KEY_DATA = "customProfile_ls_data";
+const LS_KEY_ENABLED = "customProfile_ls_enabled";
 const DS_ALL_DATA = "customProfile_allData";
 const DS_ALL_ENABLED = "customProfile_allEnabled";
-const LS_ALL_DATA = "EndcordCP_allData";
-const LS_ALL_ENABLED = "EndcordCP_allEnabled";
+const LS_ALL_DATA = "customProfile_ls_allData";
+const LS_ALL_ENABLED = "customProfile_ls_allEnabled";
 
 let storedData: CustomProfileData = {};
 let isEnabled = false;
@@ -184,7 +184,7 @@ let allAccountsEnabled: Record<string, boolean> = {};
 // Saved presets, by account id
 let allPresetsData: Record<string, SavedPreset[]> = {};
 
-const LS_PRESETS = "EndcordCP_presets";
+const LS_PRESETS = "customProfile_ls_presets";
 
 function rememberProfile(userId: string, badges?: any[]) {
     if (!userId) return;
@@ -1360,7 +1360,7 @@ export default definePlugin({
     name: "CustomProfile",
     enabledByDefault: true,
     description: t("Visually customize your Discord profile (username, PFP, banner, badges, bio...). Other Endcord users see it too."),
-    authors: [Devs.rootpoi],
+    authors: [Devs.rootpoi, Devs.nc],
     dependencies: ["HeaderBarAPI", "ContextMenuAPI"],
     settings,
 

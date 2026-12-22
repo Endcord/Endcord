@@ -31,8 +31,6 @@ function randomSeconds(date: Date): Date {
 
 // ---- Persistence ----
 const STORAGE_KEY = "endcord_fakedm_fakes";
-// What was saved before the key was renamed
-const OLD_STORAGE_KEY = "nightcord_fakedm_fakes";
 
 interface PersistedMessage {
     type: "message";
@@ -59,7 +57,7 @@ type PersistedFake = PersistedMessage | PersistedCall;
 
 function loadPersisted(): PersistedFake[] {
     try {
-        const raw = localStorage.getItem(STORAGE_KEY) ?? localStorage.getItem(OLD_STORAGE_KEY);
+        const raw = localStorage.getItem(STORAGE_KEY);
         return raw ? JSON.parse(raw) : [];
     } catch { return []; }
 }
@@ -67,7 +65,6 @@ function loadPersisted(): PersistedFake[] {
 function savePersisted(fakes: PersistedFake[]) {
     try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(fakes));
-        localStorage.removeItem(OLD_STORAGE_KEY);
     } catch { }
 }
 
@@ -598,7 +595,7 @@ export default definePlugin({
     name: "FakeDM",
     enabledByDefault: false,
     description: "Injects fake local messages into a DM or group DM. Button in the text bar. Persists across restarts.",
-    authors: [Devs.vpg],
+    authors: [Devs.vpg, Devs.nc],
     dependencies: ["ChatInputButtonAPI"],
 
     chatBarButton: {

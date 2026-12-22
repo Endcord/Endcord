@@ -440,7 +440,7 @@ export default (): LangTable => ({
     "UserVoiceShow": "Indique quand un utilisateur est en vocal",
     "USRBG": "Affiche les bannières USRBG, sans Nitro",
     "ValidReply": "Corrige « Impossible de charger le message » au survol d'une réponse",
-    "ValidUser": "Corrige les mentions « @unknown-user » d'utilisateurs inconnus (survolez)",
+    "ValidUser": "Corrige les mentions « @unknown-user » d'utilisateurs non définis (survolez)",
     "VcNarrator": "Annonce au narrateur les arrivées, départs et déplacements en vocal",
     "VCPanelSettings": "Contrôlez les réglages vocaux depuis le panneau vocal",
     "VibeCheck": "/vibe lance une ambiance vaporwave au hasard dans le chat.",

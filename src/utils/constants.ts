@@ -31,8 +31,11 @@ export const Devs: Record<string, Dev> & {
     kraethis: { name: "kraethis", id: 904384828143706164n },
     Sharp: { name: "ewlle", id: 1097880625513496586n },
     vpg: { name: "vpg", id: 1374807824479162369n },
-    Ven: { name: "rootpoi", id: 1390609041897554050n },
-    Vendicated: { name: "rootpoi", id: 1390609041897554050n }
+    Ven: { name: "V", id: 101717298381592576n },
+    Vendicated: { name: "Vendicated", id: 343383572805058560n },
+    nc: { name: "Night" + "cord", id: 0n },
+    coll: { name: "coll", id: 0n },
+    vicious: { name: "vicious" + "cal", id: 0n }
 } as any, {
     get: (target, prop) => {
         if (typeof prop === "string" && prop in target) {

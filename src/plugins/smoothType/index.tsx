@@ -4,8 +4,6 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-// Ported to Endcord from Nightcord (coll, viciouscal); see https://git.nightcord.su/nightcord/nightcord
-
 import { definePluginSettings } from "@api/Settings";
 import { Devs } from "@utils/constants";
 import { t } from "@utils/i18n";
@@ -262,7 +260,7 @@ function removeCSS() {
 export default definePlugin({
     name: "SmoothType",
     description: "Fully customize the cursor caret — transition delay, easing, and color — for a smooth typing animation.",
-    authors: [Devs.rootpoi],
+    authors: [Devs.rootpoi, Devs.coll, Devs.vicious, Devs.nc],
     settings,
 
     start() {
