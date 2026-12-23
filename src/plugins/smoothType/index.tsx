@@ -260,7 +260,7 @@ function removeCSS() {
 export default definePlugin({
     name: "SmoothType",
     description: "Fully customize the cursor caret — transition delay, easing, and color — for a smooth typing animation.",
-    authors: [Devs.rootpoi, Devs.coll, Devs.vicious, Devs.nc],
+    authors: [Devs.rootpoi, Devs.coll, Devs.vicious],
     settings,
 
     start() {
@@ -274,7 +274,10 @@ export default definePlugin({
         stopObserver();
         stopListeners();
         removeCSS();
-        if (blinkTimer) clearTimeout(blinkTimer);
+        if (blinkTimer) {
+            clearTimeout(blinkTimer);
+            blinkTimer = null;
+        }
         document.getElementById("vc-smoothtype-caret")?.remove();
         rafPending = false;
     },

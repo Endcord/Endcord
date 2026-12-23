@@ -595,7 +595,7 @@ export default definePlugin({
     name: "FakeDM",
     enabledByDefault: false,
     description: "Injects fake local messages into a DM or group DM. Button in the text bar. Persists across restarts.",
-    authors: [Devs.vpg, Devs.nc],
+    authors: [Devs.vpg],
     dependencies: ["ChatInputButtonAPI"],
 
     chatBarButton: {

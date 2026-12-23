@@ -1360,7 +1360,7 @@ export default definePlugin({
     name: "CustomProfile",
     enabledByDefault: true,
     description: t("Visually customize your Discord profile (username, PFP, banner, badges, bio...). Other Endcord users see it too."),
-    authors: [Devs.rootpoi, Devs.nc],
+    authors: [Devs.rootpoi],
     dependencies: ["HeaderBarAPI", "ContextMenuAPI"],
     settings,
 
